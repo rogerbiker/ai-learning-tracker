@@ -1,0 +1,85 @@
+// 5 筆範例資料 — 涵蓋不同科目、理解程度、練習時間、產出作品
+// 日期分散在 2026 年 2 月、3 月、4 月，以呈現月盤點與季回顧效果
+
+export const SEED_DATA = [
+  {
+    id: 'seed-001',
+    subjectId: 2,
+    term: 'n8n',
+    understandingLevel: 1,
+    source: 'YouTube',
+    application: '在 YouTube 看到介紹影片，了解它是 workflow automation 平台',
+    continueNextMonth: true,
+    practiceTime: 0,
+    practiceTimeUnit: 'minutes',
+    outputType: '',
+    outputTitle: '',
+    outputLink: '',
+    outputDescription: '',
+    dateCreated: '2026-04-05T10:30:00.000Z'
+  },
+  {
+    id: 'seed-002',
+    subjectId: 3,
+    term: 'ChatGPT',
+    understandingLevel: 2,
+    source: '日常練用',
+    application: '用 ChatGPT 整理會議筆記與待辦清單',
+    continueNextMonth: true,
+    practiceTime: 45,
+    practiceTimeUnit: 'minutes',
+    outputType: 'note',
+    outputTitle: 'AI 學習科目整理筆記',
+    outputLink: '',
+    outputDescription: '將阿亮建議的 10 個 AI 科目整理成個人學習紀錄',
+    dateCreated: '2026-04-07T14:00:00.000Z'
+  },
+  {
+    id: 'seed-003',
+    subjectId: 4,
+    term: 'Prompt Engineering',
+    understandingLevel: 2,
+    source: '蘋果總裁班',
+    application: '在課堂上練習用不同 Prompt 結構讓 AI 產出更精準的段落',
+    continueNextMonth: true,
+    practiceTime: 1.5,
+    practiceTimeUnit: 'hours',
+    outputType: 'pdf',
+    outputTitle: 'Prompt 技巧對照表',
+    outputLink: 'https://example.com/prompt-cheatsheet',
+    outputDescription: '整理出 5 種常用 Prompt 結構與實例，匯出成 PDF 分享給同學',
+    dateCreated: '2026-03-20T09:00:00.000Z'
+  },
+  {
+    id: 'seed-004',
+    subjectId: 7,
+    term: 'Google Stitch',
+    understandingLevel: 1,
+    source: 'YouTube',
+    application: '知道是 Google 推出的 AI UI 設計工具，用自然語言產出介面原型',
+    continueNextMonth: true,
+    practiceTime: 20,
+    practiceTimeUnit: 'minutes',
+    outputType: '',
+    outputTitle: '',
+    outputLink: '',
+    outputDescription: '',
+    dateCreated: '2026-04-02T16:00:00.000Z'
+  },
+  {
+    id: 'seed-005',
+    subjectId: 10,
+    term: 'AI 日記系統',
+    understandingLevel: 3,
+    source: '日常練用',
+    application: '用 AI 輔助寫每日反思日記，搭配語音輸入與自動分類',
+    continueNextMonth: true,
+    practiceTime: 2,
+    practiceTimeUnit: 'hours',
+    outputType: 'word',
+    outputTitle: 'AI 輔助反思日記模板',
+    outputLink: '',
+    outputDescription: '用 AI 協作完成一套個人化的日記模板，包含情緒紀錄與行動項目',
+    dateCreated: '2026-02-15T08:00:00.000Z'
+  }
+];
